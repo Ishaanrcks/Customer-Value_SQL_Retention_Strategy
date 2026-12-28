@@ -49,7 +49,7 @@ At an assumed 20% discount depth and 50% gross margin, this recovers about **$43
 6. **Statistical validation:** 16 significance tests, including a corrected test across all 50 states.
 7. **Retention playbook:** promo sunset plan plus ideal customer profile.
 
-The full walkthrough, with every table and number, is in **[SOLUTION.md](SOLUTION.md)**.
+The full walkthrough, with every table and number, is in **[SOLUTION.md](SOLUTION.md)**. For the short version, see the 13-slide **[presentation deck](docs/Presentation.pdf)**.
 
 ## Repository structure
 
@@ -60,6 +60,7 @@ The full walkthrough, with every table and number, is in **[SOLUTION.md](SOLUTIO
 |-- customer_value_analysis.ipynb      the analysis notebook (Python + SQL)
 |-- Dataset.csv                        dataset provided with the problem statement
 |-- docs/
+|   |-- Presentation.pdf               13-slide summary deck
 |   `-- Problem_Statement.pdf          our problem statement (dataset link on page 2)
 `-- outputs/
     `-- cleaned_customer_features.csv  cleaned data with all engineered features
@@ -74,6 +75,7 @@ The full walkthrough, with every table and number, is in **[SOLUTION.md](SOLUTIO
 | SQL segmentation queries | Notebook section 6 |
 | Promo sunset plan + ideal customer profile | Notebook section 8 |
 | One-page executive summary | Notebook section 0 |
+| Presentation deck | `docs/Presentation.pdf` |
 
 ## How to run
 
